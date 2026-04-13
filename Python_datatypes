@@ -55,14 +55,13 @@
 # print(name.upper())
 # print(heading.title())
 
-fruit='grapes are good to great health'
+# fruit='grapes are good to great health'
 
-print(fruit.find('s'))#5
-print(fruit.rfind('g'))#19
-print(fruit.find('he'))#25 that is the index of the first letter in the sample
-print(fruit.find('gr'))
-print(fruit.find('t'))
-print(fruit.find('al'))
-print(fruit.find('l'))
-print(fruit.find(' '))
-print(fruit.find('o','d'))
+# print(fruit.find('s'))#5
+# print(fruit.rfind('g'))#19
+# print(fruit.find('he'))#25 that is the index of the first letter in the sample
+# print(fruit.find('gr'))
+# print(fruit.find('t'))
+# print(fruit.find('al'))
+# print(fruit.find('l'))
+# print(fruit.find(' '))

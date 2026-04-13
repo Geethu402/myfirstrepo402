@@ -1,0 +1,68 @@
+# string data types
+# text='unconventional'
+
+# print(text[0])
+# print(text[4])
+# print(text[13])
+# print(text[0:4:1])
+# print(text[11:14:1])
+# print(text[2:5:1])
+# print(text[5:9:1])
+# print(text[2:14])
+# print(text[0:12])
+# print(text[3:10])
+# print(text[2:])
+# # print(text[:-2])
+
+
+# email='geethu123@gmail.com'
+
+# print(email[:email.index('@')])
+# text ='learningpython'
+# print(text[:6])
+# print(text[text.index('t'):])
+# print(text[text.index('p'):])
+
+# text ='datascience'
+# print(text[4:])
+# print(text[:4])
+# print(text[4:7])
+# print(text[3:])
+
+# email ='team.alpha@comapny.com'
+# print(email[:email.index('@')])
+# print(email[email.index('c'):email.index('.'):1])
+# print(email[email.index('c'):])
+# print(email[:email.index('.')])
+# print(email[email.index('c'):email.index('.',email.index('@')):1])
+
+# text='DataAnalytics'
+
+# print(text[:4])
+# print(text[text.index('i'):])
+# print(text[text.index('t',text.index('y')):])
+# print(text[::-1])
+# print(text[4:])
+# print(text[::2])
+# print(text[:4][::-1]+text[4:])
+
+# name= 'geethU'
+# heading='once upon a time'
+
+# print(name.swapcase())
+# print(name.capitalize())
+# print(name.lower())
+# print(name.upper())
+# print(heading.title())
+
+fruit='grapes are good to great health'
+
+print(fruit.find('s'))#5
+print(fruit.rfind('g'))#19
+print(fruit.find('he'))#25 that is the index of the first letter in the sample
+print(fruit.find('gr'))
+print(fruit.find('t'))
+print(fruit.find('al'))
+print(fruit.find('l'))
+print(fruit.find(' '))
+print(fruit.find('o','d'))
